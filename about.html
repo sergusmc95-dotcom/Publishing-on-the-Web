@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- Global Step 5: viewport line so the layout adapts to phone screens. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Page title for the About Us page. -->
+    <title>Canyon &amp; Coast Tacos | About Us</title>
+    <!-- Global Step 5: link to the shared external style sheet. -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Global Step 3: one wrapper around header, nav, main, and footer, in that order. -->
+    <div id="wrapper">
+        <!-- id="top" is the target of the "Back to top" link in the footer.
+             The logo sits beside the site name. -->
+        <header id="top">
+            <img src="images/logo.svg" alt="Canyon &amp; Coast Tacos logo" width="120" height="110">
+            <h1>Canyon &amp; Coast Tacos</h1>
+        </header>
+
+        <!-- Global Step 4: the same four relative links on every page.
+             aria-current="page" marks the page being viewed. -->
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="about.html" aria-current="page">About</a>
+            <a href="pickup.html">Pickup</a>
+        </nav>
+
+        <main>
+            <h2>About Canyon &amp; Coast</h2>
+
+            <!-- Short statement describing the page. -->
+            <p>We bring the flavors of Southern California's taco shops to your
+                neighborhood. Here is a closer look at what goes into every meal
+                we serve.</p>
+
+            <!-- Each point from Assignment 3: h4 title and an indented paragraph
+                 with a floated image. -->
+            <div class="point">
+                <h4>Handmade Tortillas</h4>
+                <p><img src="images/tortillas.svg" alt="Stack of tortillas" width="120" height="100">
+                    Every taco starts with a corn tortilla pressed by hand in our
+                    kitchen, so each one is soft, warm, and full of flavor.</p>
+            </div>
+
+            <div class="point">
+                <h4>House-Made Salsas</h4>
+                <p><img src="images/salsas.svg" alt="Bowls of red and green salsa" width="120" height="100">
+                    Our red and green salsas are made fresh in house to go with
+                    every taco, burrito, and basket of chips.</p>
+            </div>
+
+            <div class="point">
+                <h4>Aguas Frescas</h4>
+                <p><img src="images/aguas.svg" alt="Jars of aguas frescas" width="120" height="100">
+                    Cool off with a refreshing seasonal fruit drink, the perfect
+                    match for anything off the grill.</p>
+            </div>
+
+            <div class="point">
+                <h4>Dine In or Take Out</h4>
+                <p><img src="images/takeout.svg" alt="Takeout bag and table" width="120" height="100">
+                    Stay and enjoy your meal in our casual, family-friendly dining
+                    room, or take your favorites home with you.</p>
+                <!-- Third page Step 4: a descriptive link that connects this entry to the visit. -->
+                <p><a href="pickup.html#pickup-form">Plan a takeout pickup</a></p>
+            </div>
+
+            <!-- A second link sends visitors to the price table. -->
+            <p><a href="menu.html#taco-menu">See the menu before you visit</a></p>
+        </main>
+
+        <!-- Footer: copyright, email link, and a Back to top link. -->
+        <footer>
+            Copyright &copy; 2026 Canyon &amp; Coast Tacos<br>
+            <a href="mailto:hello@canyonandcoast.example">hello@canyonandcoast.example</a>
+            &middot; <a href="#top">Back to top</a>
+        </footer>
+    </div>
+</body>
+</html>

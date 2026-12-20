@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- Global Step 5: viewport line so the layout adapts to phone screens. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Global Step 1: pickup.html started as a copy of about.html with main cleared and its own title. -->
+    <title>Canyon &amp; Coast Tacos | Plan a Pickup</title>
+    <!-- Global Step 5: link to the shared external style sheet. -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Global Step 3: one wrapper around header, nav, main, and footer, in that order. -->
+    <div id="wrapper">
+        <!-- id="top" is the target of the "Back to top" link in the footer.
+             The logo sits beside the site name. -->
+        <header id="top">
+            <img src="images/logo.svg" alt="Canyon &amp; Coast Tacos logo" width="120" height="110">
+            <h1>Canyon &amp; Coast Tacos</h1>
+        </header>
+
+        <!-- Global Step 4: the same four relative links on every page.
+             aria-current="page" marks the page being viewed. -->
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="about.html">About</a>
+            <a href="pickup.html" aria-current="page">Pickup</a>
+        </nav>
+
+        <main>
+            <h2>Plan a Pickup</h2>
+            <!-- Pickup Step 1: short introduction. -->
+            <p>Try a practice takeout order. All three choices are required.
+                This is a classroom demo, so no order is placed.</p>
+
+            <!-- The form id is the destination of the "Plan a pickup" link on Menu.
+                 GET reloads this page with the choices in the address bar and jumps to #preview. -->
+            <form id="pickup-form" action="pickup.html#preview" method="get">
+                <fieldset>
+                    <legend>Order details</legend>
+                    <!-- .fields puts Item and Quantity side by side (stacked on phones). -->
+                    <div class="fields">
+                        <div>
+                            <label for="item">Menu item</label>
+                            <!-- The empty first value makes a real choice required.
+                                 Options match the rows of the menu table. -->
+                            <select id="item" name="item" required>
+                                <option value="">Choose an item</option>
+                            <option value="carne-asada">Carne Asada Taco</option>
+                            <option value="pollo-asado">Pollo Asado Taco</option>
+                            <option value="shrimp">Coastal Shrimp Taco</option>
+                            <option value="veggie-burrito">Veggie Burrito</option>
+                            <option value="chips-guac">Chips &amp; Guacamole</option>
+                            <option value="agua-fresca">Agua Fresca</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="qty">Quantity (1&ndash;6)</label>
+                            <input id="qty" name="qty" type="number"
+                                   min="1" max="6" step="1" required>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <!-- Pickup Step 2: both radio buttons share name="window",
+                     so only one pickup window can be selected. -->
+                <fieldset>
+                    <legend>Pickup window</legend>
+                    <input id="lunch" name="window" type="radio" value="lunch" required>
+                    <label for="lunch">Lunch</label>
+                    <input id="dinner" name="window" type="radio" value="dinner" required>
+                    <label for="dinner">Dinner</label>
+                </fieldset>
+                <button type="submit">Preview pickup</button>
+            </form>
+
+            <!-- Pickup Step 3: hidden until the URL ends in #preview (see #preview:target). -->
+            <section id="preview">
+                <h3>Pickup preview</h3>
+                <p>Check your choices in the address bar. This is a classroom demo.</p>
+                <a href="pickup.html#pickup-form">Try another pickup</a>
+            </section>
+        </main>
+
+        <!-- Footer: copyright, email link, and a Back to top link. -->
+        <footer>
+            Copyright &copy; 2026 Canyon &amp; Coast Tacos<br>
+            <a href="mailto:hello@canyonandcoast.example">hello@canyonandcoast.example</a>
+            &middot; <a href="#top">Back to top</a>
+        </footer>
+    </div>
+</body>
+</html>

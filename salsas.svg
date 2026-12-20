@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="100" viewBox="0 0 120 100">
+  <!-- Original illustration: bowls of red and green salsa -->
+  <rect width="120" height="100" rx="8" fill="#2F4A3A"/>
+  <ellipse cx="38" cy="50" rx="26" ry="9" fill="#C8372D"/><path d="M12 50 a26 26 0 0 0 52 0 z" fill="#E8DCC4" stroke="#B8A888" stroke-width="2"/>
+  <ellipse cx="82" cy="62" rx="26" ry="9" fill="#6FAE3E"/><path d="M56 62 a26 26 0 0 0 52 0 z" fill="#E8DCC4" stroke="#B8A888" stroke-width="2"/>
+  <g fill="#F4EEE0"><circle cx="30" cy="49" r="2"/><circle cx="44" cy="51" r="2"/><circle cx="78" cy="61" r="2"/><circle cx="90" cy="63" r="2"/></g>
+</svg>

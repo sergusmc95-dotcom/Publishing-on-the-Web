@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- Global Step 5: viewport line so the layout adapts to phone screens. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- A unique browser tab title identifies the menu page. -->
+    <title>Canyon &amp; Coast Tacos | Menu</title>
+    <!-- Global Step 5: link to the shared external style sheet. -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Global Step 3: one wrapper around header, nav, main, and footer, in that order. -->
+    <div id="wrapper">
+        <!-- id="top" is the target of the "Back to top" link in the footer.
+             The logo sits beside the site name. -->
+        <header id="top">
+            <img src="images/logo.svg" alt="Canyon &amp; Coast Tacos logo" width="120" height="110">
+            <h1>Canyon &amp; Coast Tacos</h1>
+        </header>
+
+        <!-- Global Step 4: the same four relative links on every page.
+             aria-current="page" marks the page being viewed. -->
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="menu.html" aria-current="page">Menu</a>
+            <a href="about.html">About</a>
+            <a href="pickup.html">Pickup</a>
+        </nav>
+
+        <main>
+            <!-- Menu: the same .lead layout as Home - introduction beside the photo. -->
+            <section class="lead">
+                <div>
+                    <h2>Our Menu</h2>
+                    <!-- Short statement about what the menu offers. -->
+                    <p>Choose from our grilled favorites, classic sides, and refreshing
+                        drinks. All tacos are served on handmade corn tortillas. Use the
+                        table to compare items before you plan a pickup.</p>
+                </div>
+                <img src="images/taco-plate.svg"
+                     alt="Illustration of three tacos on a plate with a lime">
+            </section>
+
+            <!-- Menu Steps 1-2: comparison table. The id matches the link on Home.
+                 Each row has one row header (item) and two data cells. -->
+            <div class="table-wrap">
+                <table id="taco-menu">
+                    <caption>Tacos, sides, and drinks</caption>
+                    <thead>
+                        <tr><th scope="col">Item</th><th scope="col">What's in it</th>
+                            <th scope="col">Price</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><th scope="row">Carne Asada Taco</th>
+                            <td>Grilled steak, diced onion, cilantro, and fresh salsa</td><td>$3.75</td></tr>
+                        <tr><th scope="row">Pollo Asado Taco</th>
+                            <td>Marinated grilled chicken, cabbage, and roasted salsa</td><td>$3.50</td></tr>
+                        <tr><th scope="row">Coastal Shrimp Taco</th>
+                            <td>Seasoned shrimp, cabbage slaw, and lime crema</td><td>$4.50</td></tr>
+                        <tr><th scope="row">Veggie Burrito</th>
+                            <td>Grilled vegetables, rice, beans, and pico de gallo</td><td>$9.50</td></tr>
+                        <tr><th scope="row">Chips &amp; Guacamole</th>
+                            <td>Crisp tortilla chips with freshly made guacamole</td><td>$5.50</td></tr>
+                        <tr><th scope="row">Agua Fresca</th>
+                            <td>A refreshing seasonal fruit drink</td><td>$3.25</td></tr>
+                    </tbody>
+                    <!-- A note that applies to the whole table spans all three columns. -->
+                    <tfoot><tr><td colspan="3">Prices are for one item. Tacos come on handmade corn tortillas.</td>
+                    </tr></tfoot>
+                </table>
+            </div>
+            <!-- Link to the form on the Pickup page. -->
+            <a href="pickup.html#pickup-form">Plan a pickup</a>
+        </main>
+
+        <!-- Footer: copyright, email link, and a Back to top link. -->
+        <footer>
+            Copyright &copy; 2026 Canyon &amp; Coast Tacos<br>
+            <a href="mailto:hello@canyonandcoast.example">hello@canyonandcoast.example</a>
+            &middot; <a href="#top">Back to top</a>
+        </footer>
+    </div>
+</body>
+</html>

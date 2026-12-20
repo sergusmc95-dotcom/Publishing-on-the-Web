@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="100" viewBox="0 0 120 100">
+  <!-- Original illustration: dine-in table and takeout bag -->
+  <rect width="120" height="100" rx="8" fill="#D9C7A3"/>
+  <path d="M30 30 h40 l6 58 h-52 z" fill="#A67B4F" stroke="#6E4E2E" stroke-width="2"/>
+  <path d="M40 30 q10 -18 20 0" fill="none" stroke="#6E4E2E" stroke-width="3"/>
+  <circle cx="50" cy="58" r="9" fill="#F3C24E"/>
+  <rect x="78" y="56" width="32" height="6" fill="#5C2E1C"/><rect x="82" y="62" width="4" height="26" fill="#5C2E1C"/><rect x="102" y="62" width="4" height="26" fill="#5C2E1C"/>
+</svg>

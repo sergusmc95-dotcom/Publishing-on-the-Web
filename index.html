@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- Global Step 5: viewport line so the layout adapts to phone screens. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- The title appears in the browser tab. -->
+    <title>Canyon &amp; Coast Tacos | Home</title>
+    <!-- Global Step 5: link to the shared external style sheet. -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Global Step 3: one wrapper around header, nav, main, and footer, in that order. -->
+    <div id="wrapper">
+        <!-- id="top" is the target of the "Back to top" link in the footer.
+             The logo sits beside the site name. -->
+        <header id="top">
+            <img src="images/logo.svg" alt="Canyon &amp; Coast Tacos logo" width="120" height="110">
+            <h1>Canyon &amp; Coast Tacos</h1>
+        </header>
+
+        <!-- Global Step 4: the same four relative links on every page.
+             aria-current="page" marks the page being viewed. -->
+        <nav aria-label="Main navigation">
+            <a href="index.html" aria-current="page">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="about.html">About</a>
+            <a href="pickup.html">Pickup</a>
+        </nav>
+
+        <main>
+            <!-- Home Step 1: the text div and the image are the two children of .lead,
+                 so flexbox places them side by side (stacked on phones). -->
+            <section class="lead">
+                <div>
+                    <!-- Short attention-grabbing statement. -->
+                    <h2>Where the Canyon Meets the Coast</h2>
+
+                    <!-- Overview of the restaurant and the website. -->
+                    <p>Canyon &amp; Coast Tacos is a neighborhood restaurant inspired by
+                        Southern California's Mexican food culture. We serve freshly
+                        prepared tacos, burritos, and traditional sides in a casual,
+                        family-friendly atmosphere. Browse our menu and learn more
+                        about what makes our kitchen special.</p>
+
+                    <h3>Features</h3>
+
+                    <!-- Highlights of the restaurant. -->
+                    <ul>
+                        <li>Freshly grilled carne asada, chicken, and shrimp tacos</li>
+                        <li>Handmade tortillas and house-made salsas</li>
+                        <li>Vegetarian options and traditional sides</li>
+                        <li>Dine-in and takeout meals</li>
+                        <li>Refreshing aguas frescas</li>
+                    </ul>
+
+                    <!-- Link to the price table on the Menu page. -->
+                    <a href="menu.html#taco-menu">Compare tacos and prices</a>
+                </div>
+                <img src="images/canyon-coast.svg"
+                     alt="Illustration of canyon walls meeting the ocean at sunset">
+            </section>
+
+            <!-- Restaurant address and phone number. -->
+            <p>1250 Canyon Trail<br>
+                Moreno Valley, CA 92553<br>
+                (951) 555-0148</p>
+        </main>
+
+        <!-- Footer: copyright, email link, and a Back to top link. -->
+        <footer>
+            Copyright &copy; 2026 Canyon &amp; Coast Tacos<br>
+            <a href="mailto:hello@canyonandcoast.example">hello@canyonandcoast.example</a>
+            &middot; <a href="#top">Back to top</a>
+        </footer>
+    </div>
+</body>
+</html>

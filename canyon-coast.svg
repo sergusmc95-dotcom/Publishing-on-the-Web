@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <!-- Original illustration: canyon walls meeting the coast at sunset -->
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2A65A"/><stop offset="1" stop-color="#FCE3A8"/></linearGradient>
+  <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3E8FA6"/><stop offset="1" stop-color="#1F5E73"/></linearGradient></defs>
+  <rect width="400" height="300" fill="url(#sky)"/>
+  <circle cx="200" cy="175" r="46" fill="#F7D36B"/>
+  <rect y="175" width="400" height="125" fill="url(#sea)"/>
+  <path d="M120 190 h160" stroke="#F7D36B" stroke-width="4" opacity=".6"/><path d="M150 205 h100" stroke="#F7D36B" stroke-width="3" opacity=".5"/>
+  <path d="M0 60 L40 70 L55 110 L85 120 L100 170 L130 210 L150 300 L0 300 Z" fill="#A4532F"/>
+  <path d="M0 120 L35 130 L60 180 L90 220 L110 300 L0 300 Z" fill="#7E3B22"/>
+  <path d="M400 80 L355 90 L340 130 L305 145 L290 190 L265 225 L250 300 L400 300 Z" fill="#A4532F"/>
+  <path d="M400 140 L360 150 L335 200 L305 240 L290 300 L400 300 Z" fill="#7E3B22"/>
+  <path d="M150 300 Q200 255 250 300 Z" fill="#E9C98A"/>
+  <g fill="#3E6B2E"><path d="M60 175 l10 -30 l10 30 z"/><path d="M320 185 l9 -28 l9 28 z"/></g>
+</svg>

@@ -1,0 +1,197 @@
+/* ==========================================================
+   Canyon & Coast Tacos - external style sheet
+   CMPS 218, Assignment 4 - Sergio Rodarte
+   Shared by index.html, menu.html, about.html, and pickup.html
+   ========================================================== */
+
+/* Page background and default text (from Assignment 2). */
+body {
+    background-color: #E3C98F;
+    color: #221811;
+    font-family: Verdana, Arial, sans-serif;
+}
+
+/* Centered page container with a light background and shadow. */
+#wrapper {
+    width: 80%;
+    margin-right: auto;
+    margin-left: auto;
+    background-color: #FCEBB6;
+    box-shadow: 3px 3px 10px #6E4E2E;
+}
+
+/* Global 1 - Header with the logo placed next to the site title. */
+header {
+    background-color: #D2B48C;
+    display: flex;             /* logo and title side by side */
+    align-items: center;
+    gap: 24px;
+}
+
+header img {
+    display: block;
+}
+
+/* Global 2 - Custom fonts for each heading level, paragraphs, and footer. */
+h1 {
+    margin: 0;
+    font-family: "Trebuchet MS", "Fira Sans", Arial, sans-serif;
+    font-size: 2.6em;
+    line-height: 110px;        /* matches the logo height so the title is centered beside it */
+}
+
+h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #7E3B22;
+}
+
+h3 {
+    font-family: Tahoma, "DejaVu Sans", sans-serif;
+    color: #2F4A3A;
+}
+
+h4 {
+    font-family: "Trebuchet MS", "Fira Sans", Arial, sans-serif;
+}
+
+p, li, dd {
+    font-family: Verdana, "DejaVu Sans", sans-serif;
+    font-size: .95em;
+    line-height: 1.5;
+}
+
+/* Global 3 - Navigation bar: centered, bold, and no underline on the links. */
+nav {
+    text-align: center;
+    font-weight: bold;
+    font-family: "Trebuchet MS", "Fira Sans", Arial, sans-serif;
+    font-size: 1.3em;
+    padding: 10px 0;
+}
+
+/* Global 4 - Link states, each with its own color.
+   Order matters: :link, :visited, :hover, :active. */
+a:link {
+    color: #2F4A3A;            /* dark green - unvisited link */
+}
+
+a:visited {
+    color: #7E3B22;            /* canyon red - visited link */
+}
+
+a:hover {
+    color: #E8833A;            /* sunset orange - mouse over link */
+}
+
+a:active {
+    color: #3E8FA6;            /* coast blue - while being clicked */
+}
+
+/* Main content area, with padding inside the wrapper. */
+main {
+    padding: 0 30px 20px;
+    overflow: auto;            /* contains floated images */
+}
+
+/* Menu items. */
+dt {
+    font-weight: bold;
+    font-family: Tahoma, "DejaVu Sans", sans-serif;
+}
+
+dd {
+    margin-bottom: 8px;
+}
+
+/* About page - one div per point. */
+.point h4 {
+    background-color: #D2B48C;
+    text-align: left;
+    box-shadow: 2px 2px 5px #6E4E2E;
+    padding: 6px 12px;
+    margin-bottom: 12px;
+}
+
+/* Indented description paragraph with a small floated image. */
+.point p {
+    margin-left: 60px;
+    overflow: auto;            /* keeps the floated image inside the paragraph */
+}
+
+.point img {
+    float: left;
+    margin-right: 15px;
+}
+
+/* Footer from Assignment 2, with its own font. */
+footer {
+    background-color: #D2B48C;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: .60em;
+    font-style: italic;
+    text-align: center;
+    padding: 6px 0;
+}
+
+/* ==========================================================
+   Assignment 4 additions
+   ========================================================== */
+
+/* Shared layout - desktop (Home Step 2). */
+* { box-sizing: border-box; }
+#wrapper { width: 80%; max-width: 1080px; margin: 0 auto; }
+.lead, .fields { display: flex; gap: 1rem; }
+.lead { align-items: center; }
+.lead > div, .fields > div { flex: 1; min-width: 0; }
+.lead img { float: none; width: 36%; height: auto; }
+nav { display: flex; flex-wrap: wrap; justify-content: center; }
+nav a { padding: .5rem 1rem; text-decoration: none; }
+nav a[aria-current="page"] { border-bottom: 3px solid; }
+a:focus-visible { outline: 3px solid #317697; }
+
+/* Visible focus on form controls too. */
+select:focus-visible, input:focus-visible, button:focus-visible {
+    outline: 3px solid #317697;
+    outline-offset: 2px;
+}
+
+/* Comparison table (Menu Step 3). */
+.table-wrap { overflow-x: auto; margin-bottom: .6rem; }
+table { width: 100%; border-collapse: collapse; }
+caption { text-align: left; font-weight: bold;
+    font-family: Georgia, "Times New Roman", serif; font-size: 1.2em;
+    color: #7E3B22; padding-bottom: .4rem; }
+th, td { padding: .45rem .65rem; text-align: left;
+    border-bottom: 1px solid #d5c6ad; }
+thead { background: #553c2f; color: white; }
+tbody tr:nth-child(even) { background: #f3e8d3; }
+thead th:last-child, tbody td:last-child { text-align: right; }
+tfoot td { font-style: italic; font-size: .9em; }
+
+/* Practice pickup form (Pickup Step 4). */
+form { max-width: 640px; }
+fieldset { min-width: 0; margin: 0 0 .6rem; padding: .75rem; }
+legend { font-weight: bold; }
+.fields label { display: block; }
+select, input[type="number"] { width: 100%; padding: .4rem; }
+input[type="radio"] + label { margin-right: 1rem; }
+button { padding: .6rem 1rem; background: #553c2f; color: white;
+    border: none; font-weight: bold; cursor: pointer; }
+button:hover { background: #7E3B22; }
+#preview { display: none; }
+#preview:target { display: block; padding: .75rem;
+    border-left: 4px solid #83613e; background: #f3e8d3; }
+
+/* Phone layout (Home Step 3): stack at 640px or narrower. */
+@media (max-width: 640px) {
+    #wrapper { width: 100%; }
+    .lead, .fields { flex-direction: column; align-items: stretch; }
+    .lead img { width: 100%; }
+    nav a { flex: 1 1 40%; text-align: center; }
+    /* Smaller logo and title so the header fits a phone screen. */
+    header { gap: 12px; }
+    header img { width: 70px; height: auto; }
+    h1 { font-size: 1.6em; line-height: 1.2; }
+    main { padding: 0 16px 16px; }
+    .point p { margin-left: 0; }
+}

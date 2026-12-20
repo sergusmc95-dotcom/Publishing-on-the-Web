@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="100" viewBox="0 0 120 100">
+  <!-- Original illustration: stack of handmade tortillas -->
+  <rect width="120" height="100" rx="8" fill="#5C2E1C"/>
+  <g stroke="#C98E22" stroke-width="2">
+  <ellipse cx="60" cy="72" rx="44" ry="14" fill="#E9C27A"/><ellipse cx="60" cy="62" rx="44" ry="14" fill="#EDCB86"/>
+  <ellipse cx="60" cy="52" rx="44" ry="14" fill="#F1D493"/><ellipse cx="60" cy="42" rx="44" ry="14" fill="#F5DDA1"/></g>
+  <g fill="#B97A2E"><circle cx="45" cy="40" r="2"/><circle cx="70" cy="45" r="2.5"/><circle cx="62" cy="36" r="1.5"/></g>
+</svg>
